@@ -9,12 +9,12 @@ See https://www.geeksforgeeks.org/python-docstrings/
 import statistics as s
 
 #add constants next
-admins = {'Dominic':'Hacker','Faculty2':'ABC123','Faculty3':'123ABC'}
+admins = {'Dominic':'Hacker','Faculty2':'ABC123','Faculty3':'123ABC','Christian':'Ihuoma'}
 
 # Like the admins above is a dictionary but of students.
 # Dictionaries use curly brackets with colons to associate keys with values.
 # In this case, each student's first name is a key. The values are lists of grades.
-# Lists are denoted with square brackets.
+# Lists are denoted with square brackets. 
 # Values are indexed within starting with 0 for the first one.
 # Each value is separated by commas.
 students = {'Alex':[87,88,98],
